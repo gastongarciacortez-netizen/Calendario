@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-BO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16483f">
+  <title>Calendario religioso 2027 · Bolivia y el mundo</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="eventos.js"></script>
+  <script defer src="calendario.js"></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-interior">
+      <div><p class="lugar">Bolivia y el mundo</p><h1>Calendario religioso</h1></div>
+      <span class="anio">2027</span>
+    </div>
+  </header>
+  <main>
+    <aside aria-label="Controles del calendario">
+      <section class="panel navegacion" aria-label="Elegir mes y día">
+        <div class="controles-mes">
+          <button id="anterior" type="button" aria-label="Mes anterior">‹</button>
+          <select id="mes" aria-label="Mes del año"></select>
+          <button id="siguiente" type="button" aria-label="Mes siguiente">›</button>
+        </div>
+        <div class="semana" aria-hidden="true"><span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span></div>
+        <div id="dias" class="dias" role="group" aria-label="Seleccionar un día"></div>
+        <button type="button" id="todo-mes" hidden>Ver todo el mes</button>
+      </section>
+      <fieldset class="panel filtros">
+        <legend>Mostrar u ocultar</legend>
+        <label class="opcion"><span><i class="marca mundial"></i>Mundial</span><input type="checkbox" value="mundial" checked></label>
+        <label class="opcion"><span><i class="marca bolivia"></i>Bolivia por departamento</span><input type="checkbox" value="bolivia" checked></label>
+        <label class="etiqueta" for="departamento">Filtrar solo las fiestas de Bolivia</label>
+        <select id="departamento"></select>
+        <label class="opcion"><span><i class="marca santos"></i>Santos en general</span><input type="checkbox" value="santos" checked></label>
+        <p class="nota">Las fiestas patronales de cada localidad aparecen en Bolivia. El santoral reúne las conmemoraciones generales de santos.</p>
+      </fieldset>
+    </aside>
+    <section class="agenda" aria-labelledby="titulo-mes">
+      <div class="titulo-agenda"><h2 id="titulo-mes">Enero</h2><span id="conteo" role="status"></span></div>
+      <div id="lista"></div>
+    </section>
+  </main>
+  <noscript>Activa JavaScript para consultar las fechas y usar los filtros del calendario.</noscript>
+</body>
+</html>
